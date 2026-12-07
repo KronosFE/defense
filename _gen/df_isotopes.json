@@ -296,7 +296,7 @@
      "Feedstock: both use lithium-6, but the neutron source differs (fission core vs fusion plasma).",
      "Co-products: the fusion route co-produces helium-3 and 14 MeV neutron services from one platform.",
      "Coupling: fission-route output is tied to reactor operation; fusion-route output is tied to plasma operation.",
-     "Maturity: reactor irradiation is demonstrated; fusion breeding is at design and simulation stage."
+     "Maturity: reactor irradiation is demonstrated; fusion breeding is at the pre-construction stage."
     ]
    ],
    [

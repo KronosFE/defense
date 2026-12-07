@@ -1,6 +1,6 @@
 # Kronos Fusion Energy — /defense
 
-> 285 pages. Design-and-simulation stage; open, no economics.
+> 285 pages. Pre-construction (construction begins Q2 2027); open, no economics.
 
 - [14 MeV Neutron Supply for Defense](https://kronosfusionenergy.com/defense/14-mev-neutron-supply-for-defense.html): The breeder's stream of 14 MeV fusion neutrons is a domestic capability for materials qualification and detection-releva
 - [14 MeV Fusion vs Fission Neutrons](https://kronosfusionenergy.com/defense/14mev-vs-fission-neutron-comparison.html): Fusion and fission neutrons differ in energy, spectrum, and the damage they cause; each suits different tasks, and neith

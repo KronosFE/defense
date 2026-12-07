@@ -1388,7 +1388,7 @@
    ],
    [
     "p",
-    "All capabilities described are at the design-and-simulation stage."
+    "All capabilities described are at the pre-construction stage."
    ]
   ],
   "related": [
@@ -1516,7 +1516,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; first tritium at the first-of-a-kind unit is targeted around 2030."
+    "Pre-construction (construction begins Q2 2027); first tritium at the first-of-a-kind unit is targeted around 2030."
    ]
   ],
   "related": [
@@ -1836,7 +1836,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; a helium-3 supply-balance reconciliation is a flagged open item."
+    "Pre-construction (construction begins Q2 2027); a helium-3 supply-balance reconciliation is a flagged open item."
    ]
   ],
   "related": [
@@ -1964,7 +1964,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; a fleet does not yet exist."
+    "Pre-construction (construction begins Q2 2027); a fleet does not yet exist."
    ]
   ],
   "related": [
@@ -2092,7 +2092,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; no net-power hardware claim is made."
+    "Pre-construction (construction begins Q2 2027); no net-power hardware claim is made."
    ]
   ],
   "related": [
@@ -2288,7 +2288,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; the extrapolation is stated openly."
+    "Pre-construction (construction begins Q2 2027); the extrapolation is stated openly."
    ]
   ],
   "related": [
@@ -2352,7 +2352,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; the fuel gate is stated without softening."
+    "Pre-construction (construction begins Q2 2027); the fuel gate is stated without softening."
    ]
   ],
   "related": [
@@ -2480,7 +2480,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; figures stated without softening."
+    "Pre-construction (construction begins Q2 2027); figures stated without softening."
    ]
   ],
   "related": [
@@ -2544,7 +2544,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; the advantage is architectural, not a delivered capability."
+    "Pre-construction (construction begins Q2 2027); the advantage is architectural, not a delivered capability."
    ]
   ],
   "related": [
@@ -2608,7 +2608,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; no power-delivery claim is made."
+    "Pre-construction (construction begins Q2 2027); no power-delivery claim is made."
    ]
   ],
   "related": [
@@ -2672,7 +2672,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; the availability gate is stated plainly."
+    "Pre-construction (construction begins Q2 2027); the availability gate is stated plainly."
    ]
   ],
   "related": [
@@ -2767,7 +2767,7 @@
    ],
    [
     "p",
-    "Diesel generators are the incumbent for resilient site power: mature, available, and well understood. Their weakness is fuel: low energy density means frequent resupply and a long logistics tail. Fusion offers the opposite profile, extreme fuel density, but is at the design-and-simulation stage. An honest comparison holds both facts at once."
+    "Diesel generators are the incumbent for resilient site power: mature, available, and well understood. Their weakness is fuel: low energy density means frequent resupply and a long logistics tail. Fusion offers the opposite profile, extreme fuel density, but is at the pre-construction stage. An honest comparison holds both facts at once."
    ],
    [
     "html",
@@ -2928,7 +2928,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; storage benefit follows from density."
+    "Pre-construction (construction begins Q2 2027); storage benefit follows from density."
    ]
   ],
   "related": [
@@ -2992,7 +2992,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; water demand is not yet quantified as fielded."
+    "Pre-construction (construction begins Q2 2027); water demand is not yet quantified as fielded."
    ]
   ],
   "related": [
@@ -3056,7 +3056,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; handling requirements are being characterized."
+    "Pre-construction (construction begins Q2 2027); handling requirements are being characterized."
    ]
   ],
   "related": [
@@ -3120,7 +3120,7 @@
    ],
    [
     "p",
-    "Design-and-simulation stage; siting is analyzed conceptually, not for a built machine."
+    "Pre-construction (construction begins Q2 2027); siting is analyzed conceptually, not for a built machine."
    ]
   ],
   "related": [
@@ -3215,7 +3215,7 @@
    ],
    [
     "p",
-    "Both Kronos machines are at the design-and-simulation stage. The breeder (Hyperion) has construction targeted for Q2 2027 and first tritium around 2030 at the first-of-a-kind unit; no hardware net-gain claim is made before that. The burner (Aegis / MetroVolt) is earlier still, defined by physics and simulation with four open gates. Nothing in this section describes a fielded capability."
+    "Both Kronos machines are at the pre-construction stage. The breeder (Hyperion) has construction targeted for Q2 2027 and first tritium around 2030 at the first-of-a-kind unit; no hardware net-gain claim is made before that. The burner (Aegis / MetroVolt) is earlier still, defined by physics and simulation with four open gates. Nothing in this section describes a fielded capability."
    ],
    [
     "html",
